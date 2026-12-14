@@ -1,56 +1,22 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="stylesheet" href="./styles/style.css">
-</head>
-
-<body>
-    <header class="cabecalho">
-        <nav class="cabecalho__menu">
-            <a class="cabecalho__menu__link" href="index.html">Home</a>
-            <a class="cabecalho__menu__link" href="about.html">Sobre mim</a>
-        </nav>
-    </header>
-    <main class="apresentacao">
-        <section class="apresentacao__conteudo">
-            <h1 class="apresentacao__conteudo__titulo">Eleve seu negócio digital a outro nível<strong 
-            class="titulo-destaque">com um Front-end de qualidade!
-            </strong></h1>
-            <p class="apresentacao__conteudo__texto">Olá! Sou Joana Santos, desenvolvedora
-            Front-end com especialidade em React, HTML e
-            CSS. Ajudo pequenos negócios e designers a
-            colocarem em prática boas ideias. Vamos
-            conversar?</p>
-            <div class="apresentacao__links">
-                <h2 class="apresentacao__links__subtitulo">Acesse minhas redes</h2>
-                <a class="apresentacao__links__navegacao" href="https://github.com/rafaballerini">
-                    <img src="./assets/github.png">
-                    Github
-                </a>
-                <a class="apresentacao__links__navegacao" href="https://linkedin.com/in/rafaellaballerini">
-                    <img src="./assets/linkedin.png">
-                    linkedin
-                </a>
-                <a class="apresentacao__links__navegacao" href="https://twitch.tv/guilimadev">
-                    <img src="./assets/twitch.png">
-                    Twitch
-                </a>
-                <a class="apresentacao__links__navegacao" href="https://twitch.tv/guilimadev">
-                    <img src="./assets/whatsapp.png">
-                    Whatsapp
-                </a>
-            </div>
-        </section>
-        <img class="apresentacao__imagem" src="./assets/imagem.png" alt="Foto da Joana Santos programando">
-    </main>
-    <footer class="rodape">
-        <p>Desenvolvido por Alura.</p>
-    </footer>
-</body>
-
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfólio de Jefferson Paulo Campos: desenvolvimento web, automação e sistemas de gestão.">
+<title>Jefferson Paulo Campos | Portfólio</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1321;--panel:#152236;--line:#2b3a50;--text:#f0f5fc;--muted:#b1c0d4;--accent:#7cd9d3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}header,main,footer{max-width:1080px;margin:auto;padding:0 24px}header{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}nav{display:flex;gap:18px;flex-wrap:wrap}.brand{font-weight:800;color:var(--text);text-decoration:none}.hero{padding:56px 0 42px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:700}h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.04;letter-spacing:-.04em;margin:14px 0}h2{font-size:1.8rem;line-height:1.2}h3{line-height:1.3;margin:0 0 10px}p{color:var(--muted)}.lead{font-size:1.2rem;max-width:740px}.button{display:inline-block;background:var(--accent);color:#0b1321;padding:11px 18px;border-radius:8px;font-weight:700;text-decoration:none}.tags{display:flex;gap:8px;flex-wrap:wrap;padding:0;list-style:none}.tags li,.status{border:1px solid var(--line);border-radius:6px;padding:4px 10px;color:var(--muted);font-size:.85rem}.section{padding:30px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;align-items:flex-start}.card p{margin:10px 0}.card a{margin-top:auto;padding-top:12px}.note{border-left:3px solid var(--accent);padding:12px 18px;background:var(--panel)}footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:30px;color:var(--muted);font-size:.9rem}
+</style></head>
+<body><header><a class="brand" href="#inicio">JPC / Portfólio</a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#estudos">Estudos</a><a href="https://github.com/Jefferson29PC">GitHub</a></nav></header>
+<main id="inicio"><section class="hero"><span class="eyebrow">Desenvolvimento web · Automação de processos</span><h1>Jefferson<br>Paulo Campos</h1><p class="lead">Profissional administrativo em transição para tecnologia, com foco em desenvolvimento web e sistemas de gestão. Transformo necessidades operacionais em propostas de soluções digitais.</p><a class="button" href="#projetos">Conhecer meus projetos</a></section>
+<section class="section" id="sobre"><h2>Sobre mim</h2><p>Minha experiência administrativa me ajuda a identificar gargalos, compreender regras de negócio e propor melhorias. Estudo programação na formação DevClub e desenvolvo projetos pessoais com apoio de inteligência artificial, buscando ampliar minha autonomia na leitura, implementação e depuração de código.</p><p>Busco minha primeira oportunidade como desenvolvedor júnior.</p></section>
+<section class="section" id="projetos"><h2>Projetos em destaque</h2><div class="grid">
+<article class="card"><span class="eyebrow">Automação administrativa</span><h3>Guia do ADM</h3><span class="status">Protótipo em evolução</span><p>Proposta de centralização de pedidos, conferência administrativa e indicadores gerenciais. Nasceu de uma necessidade operacional identificada no trabalho. Ainda sem resultados de implantação mensurados.</p><p>Minha contribuição: requisitos, regras de negócio e prototipagem assistida por IA. Demonstração pública condicionada à autorização da empresa.</p></article>
+<article class="card"><span class="eyebrow">Gestão comercial</span><h3>Mercado Sabor Mineiro</h3><span class="status">Protótipo local</span><p>PDV e retaguarda de mercado com fluxos de vendas, pagamentos, estoque, validade e fechamento de caixa. Projeto de aprendizado com HTML, CSS e JavaScript.</p><p>Integrações fiscais, bancárias e segurança em servidor ainda pendentes.</p></article>
+<article class="card"><span class="eyebrow">Serviços e agendamento</span><h3>Efraim Barbearia</h3><span class="status">Repositório disponível</span><p>Aplicação web de agendamento, fidelização e administração de uma barbearia. O repositório documenta o uso de Firebase e recursos de aplicação instalável.</p><a href="https://github.com/Jefferson29PC/efraim-barbearia">Ver repositório</a></article>
+<article class="card"><span class="eyebrow">Projetos web</span><h3>Yin Yang Fisio</h3><p>Projeto web disponível no GitHub.</p><a href="https://github.com/Jefferson29PC/yinyang-fisio">Ver repositório</a></article>
+<article class="card"><span class="eyebrow">Projetos web</span><h3>Thayane Cosmetic</h3><p>Projeto web disponível no GitHub.</p><a href="https://github.com/Jefferson29PC/THAYANECOSMETIC">Ver repositório</a></article>
+<article class="card"><span class="eyebrow">Exercícios de programação</span><h3>Jogo do Número Secreto</h3><p>Projeto de estudos de lógica de programação.</p><a href="https://github.com/Jefferson29PC/Jogo-do-N-mero-Secreto">Ver repositório</a></article>
+</div><p><a href="https://github.com/Jefferson29PC?tab=repositories">Explorar todos os repositórios</a></p></section>
+<section class="section" id="estudos"><h2>Tecnologias em estudo</h2><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL</li><li>Git</li><li>GitHub</li></ul><div class="note"><strong>Próximos passos</strong><p>Consolidar JavaScript, testes e depuração; evoluir para APIs, back-end e banco de dados relacional. Os projetos utilizam IA como apoio ao desenvolvimento; meu objetivo é compreender e validar cada funcionalidade com autonomia crescente.</p></div></section></main><footer>Jefferson Paulo Campos · Portfólio profissional · <a href="https://github.com/Jefferson29PC">GitHub</a></footer></body></html>
